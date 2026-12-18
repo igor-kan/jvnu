@@ -1,0 +1,324 @@
+[
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "",
+    "text": "NoteOriginally published on Substack\n\n\n\nThis is the Quarto edition of “The Multidimensional Mind: A Unified Strategy for Learning Mathematics”, first published 2026-01-31 on Von Neumann Universe. It preserves the original essay and adds expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.\nMathematics is often mistakenly taught as a monolithic subject, yet mastering it requires a diverse toolkit of cognitive strategies. To truly understand the discipline, one must distinguish between procedural fluency—the ability to calculate and manipulate symbols—and the more creative, inductive processes of discovery and proof. A holistic approach to mathematical education treats the subject not as a set of rules to be memorized, but as an ecosystem of logic, visualization, and experimentation."
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#building-procedural-fluency-through-understanding",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#building-procedural-fluency-through-understanding",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "Building Procedural Fluency through Understanding",
+    "text": "Building Procedural Fluency through Understanding\nProcedural knowledge involves the “mechanics” of math: calculating derivatives, performing integration, or solving systems of linear equations. While these are often dismissed as rote skills, they are essential for freeing up mental bandwidth for higher-level problem-solving. The most efficient way to learn these skills is through a combination of deliberate practice and conceptual anchoring. Rather than simply memorizing the Power Rule for derivatives, a student should derive it at least once from first principles. This transforms a “recipe” into a logical conclusion, making it much easier to recall under pressure.\nTo move beyond rote repetition, students should employ interleaving, a technique where different types of problems are mixed together in a single study session. Instead of doing fifty “integration by parts” problems in a row, a learner should mix in substitution and partial fractions. This forces the brain to constantly “re-diagnose” the problem type, which is exactly the skill required during an exam. When a procedure becomes second nature, it serves as a foundation for intuition, allowing the student to look at an integral and “feel” its solution before a single line of work is written."
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#the-transition-to-rigor-proving-and-logical-reasoning",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#the-transition-to-rigor-proving-and-logical-reasoning",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "The Transition to Rigor: Proving and Logical Reasoning",
+    "text": "The Transition to Rigor: Proving and Logical Reasoning\nProving is the transition from “what” to “why.” It is a specialized form of writing that requires both linguistic precision and logical scaffolding. For many, the leap into proofs is jarring because it demands a move from calculation to deduction. The best way to bridge this gap is through imitation and decomposition. By reading classic proofs—such as Euclid’s proof of the infinitude of primes—and breaking them down into their basic components (definitions, assumptions, and logical steps), a student learns the “grammar” of mathematical truth.\nMastering proofs also requires the ability to switch between different proof techniques, such as direct proof, contradiction, and induction. A student should treat these techniques like tools in a workshop. If a direct approach feels blocked, one should immediately test the “law of the excluded middle” by assuming the negation of the conclusion. Writing a proof is an iterative process; the first draft is often a messy collection of observations, which must then be refined into the polished, linear narrative found in textbooks."
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#discovery-as-a-laboratory-heuristics-and-conjecturing",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#discovery-as-a-laboratory-heuristics-and-conjecturing",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "Discovery as a Laboratory: Heuristics and Conjecturing",
+    "text": "Discovery as a Laboratory: Heuristics and Conjecturing\nThe most exhilarating aspect of mathematics is the discovery of new patterns. This process is inductive and resembles the scientific method more than the deductive finality of a proof. To discover math, one must treat the workspace like a laboratory. This begins with the generation of specific, concrete examples. If one is investigating a property of prime numbers or a sequence, the first step is to compute the first ten, twenty, or fifty cases. Patterns are rarely visible in a single data point; they emerge from the collective behavior of a well-constructed sample set.\nIn the modern era, computer-aided experimentation has become an essential heuristic. Using tools like Python, Desmos, or GeoGebra allows a student to visualize thousands of data points or manipulate geometric shapes in real-time. This “mathematical playing” leads to the formation of conjectures—educated guesses that provide a target for a formal proof. A successful discoverer is one who is not afraid to make wrong guesses; every failed conjecture provides a constraint that narrows the path toward the truth."
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#the-power-of-visualization-and-geometric-intuition",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#the-power-of-visualization-and-geometric-intuition",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "The Power of Visualization and Geometric Intuition",
+    "text": "The Power of Visualization and Geometric Intuition\nVisualization acts as the bridge between the abstract symbol and the human mind. Many complex algebraic identities have simple, elegant geometric interpretations. When learning the distributive property or the completion of a square, drawing the corresponding areas can turn an abstract rule into a self-evident physical truth. Visual thinking allows for a “global” view of a problem, where the relationship between variables is seen as a shape or a motion rather than a static string of characters.\nEffective visualization also involves translating problems between domains. A problem in number theory can often be rephrased as a problem about lattice points in a coordinate plane, while a problem in calculus can be seen as the slope of a hill or the accumulation of water in a tank. By developing the ability to “see” math, a student gains a second layer of verification. If a calculation results in a negative area or a divergent sum that contradicts a visual intuition, the student knows exactly where to look for an error."
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#references",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#references",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "References",
+    "text": "References\nAlcock, L. (2013). How to Study for a Mathematics Degree. Oxford University Press.\nBoaler, J. (2016). Mathematical Mindsets: Unleashing Students’ Potential through Creative Math, Inspiring Messages and Innovative Teaching. Jossey-Bass.\nPólya, G. (1945). How to Solve It: A New Aspect of Mathematical Method. Princeton University Press.\nVelleman, D. J. (2019). How to Prove It: A Structured Approach (3rd ed.). Cambridge University Press.\n\n\n\n\n\n\nTipExpanded in this Quarto edition\n\n\n\nThis companion adds a worked first-principles derivation in LaTeX, an interleaving-vs-blocked model, a proof-technique table, and a practice protocol."
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#cognitive-modes-and-how-to-train-each",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#cognitive-modes-and-how-to-train-each",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "Cognitive modes and how to train each",
+    "text": "Cognitive modes and how to train each\n\n\n\n\n\n\n\n\nMode\nWhat it is\nPractice method\n\n\n\n\nProcedural fluency\nExecuting calculations accurately\nDeliberate practice + interleaving\n\n\nConceptual understanding\nKnowing why rules hold\nDerive rules from first principles\n\n\nProof & deduction\nBuilding valid arguments\nRead and decompose classic proofs\n\n\nDiscovery\nFinding patterns and conjectures\nGenerate examples; experiment computationally\n\n\nVisualization\nSeeing structure geometrically\nSketch, translate between domains"
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#deriving-the-power-rule-from-first-principles",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#deriving-the-power-rule-from-first-principles",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "Deriving the Power Rule from first principles",
+    "text": "Deriving the Power Rule from first principles\nRather than memorizing a recipe, derive it once. For a positive integer \\(n\\), expand \\((x+h)^n\\) by the binomial theorem:\n\\[\n(x+h)^n = \\sum_{k=0}^{n} \\binom{n}{k} x^{n-k} h^k\n\\]\nThen\n\\[\n\\frac{d}{dx}x^n\n= \\lim_{h\\to0}\\frac{(x+h)^n - x^n}{h}\n= \\lim_{h\\to0}\\frac{1}{h}\\sum_{k=1}^{n}\\binom{n}{k}x^{n-k}h^k\n= \\lim_{h\\to0}\\sum_{k=1}^{n}\\binom{n}{k}x^{n-k}h^{k-1}\n= nx^{n-1}.\n\\]\nEvery term with \\(k \\ge 2\\) vanishes as \\(h\\to0\\); only the \\(k=1\\) term survives."
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#why-interleaving-works-a-simple-model",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#why-interleaving-works-a-simple-model",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "Why interleaving works (a simple model)",
+    "text": "Why interleaving works (a simple model)\nLet a problem be solved correctly when the student both identifies its type and executes the method. Write\n\\[\nP_{\\text{correct}} = P(\\text{identify type}) \\cdot P(\\text{execute} \\mid \\text{type}).\n\\]\nBlocked practice (fifty integrals of one kind) maximises the second factor but lets the first atrophy because the type is always given by the set. Interleaving lowers within-type fluency slightly during practice but raises \\(P(\\text{identify type})\\)—which is exactly what an exam demands."
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#proof-techniques",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#proof-techniques",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "Proof techniques",
+    "text": "Proof techniques\n\n\n\n\n\n\n\n\nTechnique\nUse when\nFirst move\n\n\n\n\nDirect proof\nGoal follows from definitions by forward steps\nUnpack definitions, chain implications\n\n\nProof by contrapositive\nThe negation of the conclusion is easier to assume\nRewrite \\(P\\to Q\\) as \\(\\neg Q \\to \\neg P\\)\n\n\nProof by contradiction\nThe negation yields a clean impossibility\nAssume \\(\\neg P\\), derive \\(\\bot\\)\n\n\nMathematical induction\nStatement indexed by natural numbers\nProve base case, then \\(n \\Rightarrow n+1\\)\n\n\nProof by cases\nHypothesis splits naturally into exhaustive cases\nShow cases cover everything"
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#quick-numerical-sanity-check",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#quick-numerical-sanity-check",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "Quick numerical sanity check",
+    "text": "Quick numerical sanity check\nA cheap check of a derivative before writing the proof:\ndef numerical_derivative(f, x, h=1e-6):\n    return (f(x + h) - f(x - h)) / (2 * h)\n\nf = lambda x: x**5\nprint(round(numerical_derivative(f, 2.0), 4), \"vs\", 5 * 2**4)"
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#study-protocol",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#study-protocol",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "Study protocol",
+    "text": "Study protocol\n\nI derived the formula/rule at least once before using it.\nI mixed problem types in the same session (interleaving).\nI wrote down the type-identification cue for each method.\nI read one classic proof and labelled its components.\nI sketched a geometric picture when the algebra felt opaque.\nI verified a calculation with a different method or a sanity check."
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#revision-history",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#revision-history",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 01/31/2026"
+  },
+  {
+    "objectID": "posts/the-multidimensional-mind-a-unified/index.html#revision-history-1",
+    "href": "posts/the-multidimensional-mind-a-unified/index.html#revision-history-1",
+    "title": "The Multidimensional Mind: A Unified Strategy for Learning Mathematics",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 01/31/2026\nQuarto edition — expanded with code, equations, tables, and demos"
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html",
+    "href": "posts/the-art-of-mathematical-discovery/index.html",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "",
+    "text": "NoteOriginally published on Substack\n\n\n\nThis is the Quarto edition of “The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention”, first published 2026-01-31 on Von Neumann Universe. It preserves the original essay and adds expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.\nMathematics is often presented in its final, polished form: a sequence of definitions followed by airtight theorems. This “finished” view hides the chaotic and exhilarating process of discovery that precedes it. Discovering or inventing mathematics is not a linear march toward truth but an iterative cycle of experimentation, failure, and intuition. To discover math is to transition from being a consumer of known results to an architect of new structures, a journey that begins with the humble act of observation and ends with the formal proof."
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#observation-and-the-generation-of-examples",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#observation-and-the-generation-of-examples",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "Observation and the Generation of Examples",
+    "text": "Observation and the Generation of Examples\nThe discovery process almost always starts with specific examples. When faced with a new concept or a difficult problem, the first step is to generate a large volume of data points. If one is studying prime numbers, one must list them; if one is studying a new geometric transformation, one must apply it to simple shapes like triangles and circles. These examples serve as the “laboratory” for the mathematician. By getting one’s hands dirty with concrete cases, the abstract structure begins to reveal its contours. It is often helpful to choose “extreme” or “minimal” examples—such as the number zero, the empty set, or a trivial graph—as these often highlight the boundary conditions of a potential rule.\nIn the modern era, computers have become the ultimate engine for this exploratory phase. Programming languages like Python or Julia allow a researcher to generate thousands of examples in seconds, revealing patterns that would be invisible to a human with a pen and paper. This “experimental mathematics” allows for the visualization of complex functions or the testing of number-theoretic properties across billions of integers. However, a computer can only provide data; the human mind must perform the vital task of pattern recognition. This involves looking for invariants—properties that stay the same even when other variables change—and symmetries that suggest an underlying order."
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#the-heuristic-phase-guessing-and-conjecturing",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#the-heuristic-phase-guessing-and-conjecturing",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "The Heuristic Phase: Guessing and Conjecturing",
+    "text": "The Heuristic Phase: Guessing and Conjecturing\nOnce a pattern is observed, the process shifts to the formation of a hypothesis or a conjecture. This is the “educated guess” stage. Mathematicians use heuristics—mental shortcuts and strategies—to bridge the gap between observation and proof. One common heuristic is analogy: asking if the current problem looks like a problem solved in a different field. Another is the “specialization” strategy, where one solves a simpler version of the problem first to see if the logic scales upward. During this phase, estimation and “back-of-the-envelope” calculations are crucial. Before trying to prove that a sequence converges, a mathematician might check if the first hundred terms seem to be approaching a limit; if they do not, the effort of a formal proof can be spared.\nA conjecture is a statement that is suspected to be true but remains unproven. The history of mathematics is driven by such guesses, from Fermat’s Last Theorem to the Riemann Hypothesis. Formulating a good conjecture is an art in itself. It must be specific enough to be testable but general enough to be meaningful. The process of refinement often involves looking for counterexamples. A single counterexample can destroy a beautiful conjecture, forcing the researcher to go back to the data and revise the “rules” of their discovery. This cycle of “guess, test, and refine” is how mathematical intuition is sharpened."
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#from-discovery-to-proof-the-methods-of-resolution",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#from-discovery-to-proof-the-methods-of-resolution",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "From Discovery to Proof: The Methods of Resolution",
+    "text": "From Discovery to Proof: The Methods of Resolution\nSolving a problem is only half of the journey; the other half is proving the solution to be universally true. The transition from an observation (e.g., “this seems to happen every time”) to a theorem (e.g., “this must happen every time”) requires a rigorous logical framework. Common approaches include direct proof, where one moves logically from axioms to the conclusion, and proof by induction, which is particularly effective for patterns involving natural numbers. If a direct approach fails, mathematicians often turn to proof by contradiction, assuming the opposite of their goal and showing it leads to a logical impossibility.\nThe “why” and “how” of a result are just as important as the result itself. In academia, a proof is evaluated not just on its correctness, but on its “elegance”—the degree to which it reveals the fundamental reason for the result’s truth. In real-world applications, such as cryptography or engineering, the discovery process is often driven by necessity. The “when” of a discovery often coincides with a crisis in another field, such as the need for more secure data transmission leading to new discoveries in prime number theory. Regardless of the motivation, the final step is always the same: expressing the solution in a way that is clear, reproducible, and logically sound, ensuring that the new piece of mathematics can be used as a foundation for future discoveries."
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#references",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#references",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "References",
+    "text": "References\nHadamard, J. (1945). The Psychology of Invention in the Mathematical Field. Princeton University Press.\nLakatos, I. (1976). Proofs and Refutations: The Logic of Mathematical Discovery. Cambridge University Press.\nPólya, G. (1954). Mathematics and Plausible Reasoning: Volume I: Induction and Analogy in Mathematics. Princeton University Press.\nPólya, G. (1945). How to Solve It: A New Aspect of Mathematical Method. Princeton University Press.\n\n\n\n\n\n\nTipExpanded in this Quarto edition\n\n\n\nThis companion adds a heuristic toolbox, a worked conjecture-and-proof example in LaTeX, a runnable exploration demo, and a discovery checklist."
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#the-discovery-loop",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#the-discovery-loop",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "The discovery loop",
+    "text": "The discovery loop\n\n\n\n\n\n\n\n\nStage\nActivity\nOutput\n\n\n\n\nObserve\nGenerate concrete examples, especially extreme/minimal ones\nData table\n\n\nConjecture\nLook for invariants and symmetries; state a testable guess\nCandidate theorem\n\n\nTest\nSearch for counterexamples; vary parameters\nSurvives or fails\n\n\nRefine\nAdjust the statement to dodge counterexamples\nSharper conjecture\n\n\nProve\nDirect proof, induction, or contradiction\nTheorem"
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#heuristic-toolbox",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#heuristic-toolbox",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "Heuristic toolbox",
+    "text": "Heuristic toolbox\n\n\n\n\n\n\n\nHeuristic\nQuestion to ask\n\n\n\n\nSpecialization\nWhat happens in the simplest or smallest case?\n\n\nGeneralization\nDoes the pattern persist when I add a parameter?\n\n\nAnalogy\nHave I seen the same structure in another field?\n\n\nExtreme cases\nWhat happens at 0, 1, infinity, or the empty set?\n\n\nWorking backwards\nWhat would the goal imply, and can I reverse the steps?\n\n\nCounterexample hunt\nWhere does my conjecture break?"
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#worked-example-from-observation-to-proof",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#worked-example-from-observation-to-proof",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "Worked example: from observation to proof",
+    "text": "Worked example: from observation to proof\nCompute the sum of the first \\(n\\) odd numbers for small \\(n\\):\n\n\n\n\\(n\\)\nSum of first \\(n\\) odd numbers\n\\(n^2\\)\n\n\n\n\n1\n1\n1\n\n\n2\n1 + 3 = 4\n4\n\n\n3\n1 + 3 + 5 = 9\n9\n\n\n4\n1 + 3 + 5 + 7 = 16\n16\n\n\n\nThe data suggests the conjecture\n\\[\n\\sum_{k=1}^{n} (2k-1) = n^2.\n\\]\nBase case. For \\(n=1\\), the left side is \\(1 = 1^2\\).\nInductive step. Assume \\(\\sum_{k=1}^{n}(2k-1)=n^2\\). Then\n\\[\n\\sum_{k=1}^{n+1}(2k-1)\n= \\left(\\sum_{k=1}^{n}(2k-1)\\right) + (2n+1)\n= n^2 + 2n + 1\n= (n+1)^2.\n\\]\nBy induction the conjecture holds for all \\(n \\ge 1\\)."
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#runnable-exploration-demo",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#runnable-exploration-demo",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "Runnable exploration demo",
+    "text": "Runnable exploration demo\nscripts/discovery_demo.py tests small conjectures against data, including:\ndef odd_sum(n: int) -&gt; int:\n    return sum(2 * k - 1 for k in range(1, n + 1))\n\ndef primes_beyond_three():\n    # Every prime greater than 3 is congruent to 1 or 5 mod 6.\n    return [p for p in range(4, 100) if (p % 6 in (1, 5)) and all(p % d for d in range(2, p))]\nA computer gives you the data cheaply; the human job is to notice the invariant and then prove it."
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#discovery-checklist",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#discovery-checklist",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "Discovery checklist",
+    "text": "Discovery checklist\n\nI generated at least 10–20 concrete examples.\nI included an extreme or minimal case.\nI wrote the conjecture as a precise, testable statement.\nI actively tried to break it with a counterexample.\nI identified which heuristic the eventual proof uses.\nI checked whether the result is interesting enough to be worth proving."
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#revision-history",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#revision-history",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 01/31/2026"
+  },
+  {
+    "objectID": "posts/the-art-of-mathematical-discovery/index.html#revision-history-1",
+    "href": "posts/the-art-of-mathematical-discovery/index.html#revision-history-1",
+    "title": "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 01/31/2026\nQuarto edition — expanded with code, equations, tables, and demos"
+  },
+  {
+    "objectID": "posts/coming-soon/index.html",
+    "href": "posts/coming-soon/index.html",
+    "title": "Coming soon",
+    "section": "",
+    "text": "NoteComing soon\n\n\n\nVon Neumann Universe is preparing its first issues. This page will be updated as posts are published on the Substack publication."
+  },
+  {
+    "objectID": "posts/coming-soon/index.html#about-von-neumann-universe",
+    "href": "posts/coming-soon/index.html#about-von-neumann-universe",
+    "title": "Coming soon",
+    "section": "About Von Neumann Universe",
+    "text": "About Von Neumann Universe\nCasual recitations and explorations of mathematics: elementary mathematics for physics, numerical analysis, and astrophysics, with guiding notes on discovery, learning, and mathematical writing."
+  },
+  {
+    "objectID": "posts/coming-soon/index.html#planned-themes",
+    "href": "posts/coming-soon/index.html#planned-themes",
+    "title": "Coming soon",
+    "section": "Planned themes",
+    "text": "Planned themes\n\nElementary math for physics\nNumerical analysis\nAstrophysics\nProof & mathematical writing\nDiscovery heuristics"
+  },
+  {
+    "objectID": "posts/coming-soon/index.html#original-post",
+    "href": "posts/coming-soon/index.html#original-post",
+    "title": "Coming soon",
+    "section": "Original post",
+    "text": "Original post\nThe original Substack placeholder reads: “Coming soon”."
+  },
+  {
+    "objectID": "posts/coming-soon/index.html#revision-history",
+    "href": "posts/coming-soon/index.html#revision-history",
+    "title": "Coming soon",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 2025-08-08"
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Von Neumann Universe",
+    "section": "About",
+    "text": "About\nCasual recitations and explorations of mathematics: elementary mathematics for physics, numerical analysis, and astrophysics, with guiding notes on discovery, learning, and mathematical writing."
+  },
+  {
+    "objectID": "index.html#what-you-will-find",
+    "href": "index.html#what-you-will-find",
+    "title": "Von Neumann Universe",
+    "section": "What you will find",
+    "text": "What you will find\n\nElementary math for physics\nNumerical analysis\nAstrophysics\nProof & mathematical writing\nDiscovery heuristics"
+  },
+  {
+    "objectID": "posts/index.html",
+    "href": "posts/index.html",
+    "title": "Posts",
+    "section": "",
+    "text": "Every post from Von Neumann Universe. Original publication: https://jvnu.substack.com.\n\n\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nThe Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention\n\n\n\nVon Neumann Universe\n\n\n\n\n\n\n2026-01-31\n\n\n\n\n\n\n\nThe Grammar of Truth: A Guide to Mathematical Writing and Proof Construction\n\n\n\nproofs\n\nwriting\n\n\n\n\n\n\n2026-01-31\n\n\n\n\n\n\n\nThe Multidimensional Mind: A Unified Strategy for Learning Mathematics\n\n\n\nVon Neumann Universe\n\n\n\n\n\n\n2026-01-31\n\n\n\n\n\n\n\nComing soon\n\n\n\nVon Neumann Universe\n\n\n\n\n\n\n2025-08-08\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "",
+    "text": "NoteOriginally published on Substack\n\n\n\nThis is the Quarto edition of “The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction”, first published 2026-01-31 on Von Neumann Universe. It preserves the original essay and adds expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.\nMathematical writing is an exercise in extreme clarity, where the goal is to lead a reader from a set of known truths to a new conclusion with such inevitability that no room remains for doubt. Unlike literary prose, which may value ambiguity or emotional resonance, mathematical prose values precision above all else. A proof is not merely a sequence of symbols; it is a specialized form of narrative. To write it well, one must treat the language of mathematics as a formal extension of natural language, adhering to rigorous standards of logic, notation, and structural organization."
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#the-architecture-of-a-proof",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#the-architecture-of-a-proof",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "The Architecture of a Proof",
+    "text": "The Architecture of a Proof\nA successful proof begins with a clear statement of the assumptions, often referred to as the hypotheses. It is essential to explicitly define the domain of all variables—for instance, specifying whether a number belongs to the set of integers or the set of complex numbers—before proceeding to the body of the argument. The internal logic of a proof must follow a linear, “if-then” progression. Every statement made must be a direct consequence of a previous statement, an established axiom, or a previously proven theorem. When the logic branches, as it does in a proof by cases, the writer must ensure that the cases are exhaustive, covering every possible scenario within the scope of the claim.\nClarity in proof writing often comes from the effective use of connective tissue. A common error among beginners is the “wall of symbols,” where a proof consists entirely of equations with no accompanying text. Professional mathematical writing uses full sentences to provide context. Words such as “therefore,” “since,” “implies,” and “consequently” act as the logical glue that tells the reader how one line leads to the next. If an equation is the “what” of mathematics, the surrounding prose is the “why.” Furthermore, the proof should conclude with a definitive marker, such as a filled square (Halmos symbol) or the abbreviation Q.E.D., signaling that the logical journey is complete."
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#notation-and-terminology",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#notation-and-terminology",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "Notation and Terminology",
+    "text": "Notation and Terminology\nPrecision in notation is the hallmark of a mature mathematician. Notation should be used to simplify, not to obfuscate. As a general rule, one should adhere to standard conventions—using $i, j, k$ for indices or $, $ for small quantities—unless there is a compelling reason to deviate. Over-notating a problem by introducing a new variable for every intermediate step can clutter the reader’s mental workspace; it is often better to reuse symbols if their scope is strictly limited or to describe a relationship in words if a formula would be unnecessarily complex.\nTerminology must be used with absolute consistency. In mathematics, words like “normal,” “regular,” and “complete” have highly specific, technical meanings that vary significantly depending on the field of study. A writer must never use a technical term colloquially within a proof, as this can lead to catastrophic misunderstandings of the underlying logic. When a new term is introduced, it should be formally defined immediately, often in a separate definition block, to ensure the reader and writer are operating under the same semantic constraints."
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#the-standards-of-mathematical-articles",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#the-standards-of-mathematical-articles",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "The Standards of Mathematical Articles",
+    "text": "The Standards of Mathematical Articles\nIn the context of a formal article, the presentation of mathematics requires a hierarchical structure. The core of the article is composed of definitions, lemmas, theorems, and corollaries. A lemma serves as a “stepping stone,” proving a smaller result that is necessary for the main argument. The theorem is the central result, the primary contribution of the paper. A corollary follows as a direct, often immediate consequence of the theorem. This hierarchy allows the reader to navigate the complexity of the argument, understanding which pieces of logic are foundational and which are the ultimate goals.\nReferences play a critical role in the ecosystem of mathematical literature. No result exists in a vacuum; every proof stands on the shoulders of centuries of prior work. Citations must be precise, pointing to specific theorem numbers or page numbers in the source text rather than just the book title. This allows the reader to verify the foundations of the current work without having to re-derive every known result in the field. Ultimately, the transition from a student who solves problems to a mathematician who writes them is marked by the realization that a proof is a social contract—a promise of truth made between a writer and a reader, bound by the universal laws of logic."
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#references",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#references",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "References",
+    "text": "References\nAlcock, L. (2013). How to Study for a Mathematics Degree. Oxford University Press.\nHigham, N. J. (2020). Handbook of Writing for the Mathematical Sciences (3rd ed.). Society for Industrial and Applied Mathematics.\nKnuth, D. E., Larrabee, T., & Roberts, P. M. (1989). Mathematical Writing. Mathematical Association of America.\nVelleman, D. J. (2019). How to Prove It: A Structured Approach (3rd ed.). Cambridge University Press.\n\n\n\n\n\n\nTipExpanded in this Quarto edition\n\n\n\nThis companion adds a proof-anatomy table, a logical-connective glossary, a complete worked proof written in the recommended style, and a proof-writing checklist."
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#anatomy-of-a-mathematical-argument",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#anatomy-of-a-mathematical-argument",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "Anatomy of a mathematical argument",
+    "text": "Anatomy of a mathematical argument\n\n\n\n\n\n\n\n\nComponent\nRole\nExample phrasing\n\n\n\n\nDefinitions\nFix the meaning of terms\n“Call a number prime if…”\n\n\nHypotheses\nState what is assumed\n“Let \\(n\\) be an odd integer.”\n\n\nLemma\nSmall stepping-stone result\n“First we show \\(p^2\\) is even…”\n\n\nTheorem\nMain claim\n“Then \\(\\sqrt{2}\\) is irrational.”\n\n\nCorollary\nImmediate consequence\n“No rational \\(r\\) satisfies \\(r^2=2\\).”"
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#connective-glossary",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#connective-glossary",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "Connective glossary",
+    "text": "Connective glossary\n\n\n\n\n\n\n\nWord\nLogical reading\n\n\n\n\ntherefore / hence / so\n\\(\\Rightarrow\\) (follows from preceding lines)\n\n\nsince / because\n\\(\\Leftarrow\\) (preceding line justifies this one)\n\n\nimplies\n\\(\\Rightarrow\\)\n\n\nif and only if / iff\n\\(\\Leftrightarrow\\)\n\n\nsuppose / assume\nintroduce a hypothesis for a sub-argument\n\n\nwithout loss of generality (WLOG)\njustify a symmetric restriction\n\n\nQ.E.D. / □\nend of proof"
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#a-worked-proof-in-the-recommended-style",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#a-worked-proof-in-the-recommended-style",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "A worked proof in the recommended style",
+    "text": "A worked proof in the recommended style\nTheorem. \\(\\sqrt{2}\\) is irrational.\nProof. Suppose, for contradiction, that \\(\\sqrt{2}\\) is rational. Then we can write\n\\[\n\\sqrt{2} = \\frac{p}{q}\n\\]\nwith \\(p,q \\in \\mathbb{Z}\\), \\(q \\neq 0\\), and \\(\\gcd(p,q)=1\\). Squaring both sides gives\n\\[\np^2 = 2q^2,\n\\]\nso \\(p^2\\) is even. Since the square of an odd integer is odd, \\(p\\) must be even; write \\(p = 2k\\) for some \\(k \\in \\mathbb{Z}\\). Substituting,\n\\[\n(2k)^2 = 2q^2 \\;\\Longrightarrow\\; 4k^2 = 2q^2 \\;\\Longrightarrow\\; q^2 = 2k^2,\n\\]\nso \\(q^2\\) is even and therefore \\(q\\) is even. Thus \\(2\\) divides both \\(p\\) and \\(q\\), contradicting \\(\\gcd(p,q)=1\\). Hence \\(\\sqrt{2}\\) cannot be rational. □\nNotice the structure: definitions and hypotheses first, one consequence per sentence, connectives (“so”, “hence”, “contradicting”) carrying the logic."
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#a-reusable-latex-skeleton",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#a-reusable-latex-skeleton",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "A reusable LaTeX skeleton",
+    "text": "A reusable LaTeX skeleton\n\\newtheorem{theorem}{Theorem}\n\\newtheorem{lemma}{Lemma}\n\n\\begin{theorem}\nFor all $n \\in \\mathbb{N}$, $\\sum_{k=1}^n (2k-1) = n^2$.\n\\end{theorem}\n\n\\begin{proof}\nBy induction. For $n=1$ the claim is immediate. Assume it holds for $n$;\nthen ...\n\\end{proof}"
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#proof-writing-checklist",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#proof-writing-checklist",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "Proof-writing checklist",
+    "text": "Proof-writing checklist\n\nEvery variable’s domain is stated before use.\nEvery technical term is defined or previously defined.\nEach sentence follows from earlier lines, a definition, or a cited theorem.\nConnectives (“therefore”, “since”) make the direction of implication clear.\nIn a proof by cases, the cases are exhaustive.\nCitations point to a specific theorem/page, not just a book title.\nThe proof ends with an explicit conclusion marker."
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#revision-history",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#revision-history",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 01/31/2026"
+  },
+  {
+    "objectID": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#revision-history-1",
+    "href": "posts/the-grammar-of-truth-a-guide-to-mathematical/index.html#revision-history-1",
+    "title": "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 01/31/2026\nQuarto edition — expanded with code, equations, tables, and demos"
+  }
+]

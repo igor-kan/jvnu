@@ -1,0 +1,20 @@
+[
+  {
+    "listing": "/index.html",
+    "items": [
+      "/posts/the-art-of-mathematical-discovery/index.html",
+      "/posts/the-grammar-of-truth-a-guide-to-mathematical/index.html",
+      "/posts/the-multidimensional-mind-a-unified/index.html",
+      "/posts/coming-soon/index.html"
+    ]
+  },
+  {
+    "listing": "/posts/index.html",
+    "items": [
+      "/posts/the-art-of-mathematical-discovery/index.html",
+      "/posts/the-grammar-of-truth-a-guide-to-mathematical/index.html",
+      "/posts/the-multidimensional-mind-a-unified/index.html",
+      "/posts/coming-soon/index.html"
+    ]
+  }
+]
