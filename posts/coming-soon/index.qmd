@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Casual explorations of mathematics"
+description: "Casual recitations and explorations of mathematics: elementary mathematics for physics, numerical analysis, and astrophysics, with guiding notes on discovery, learning, and mathematical writing."
+author: "Igor Kan"
+date: "2025-08-08"
+categories: ["Von Neumann Universe"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Von Neumann Universe** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://jvnu.substack.com).
+:::
+
+## About Von Neumann Universe
+
+Casual recitations and explorations of mathematics: elementary mathematics for physics, numerical analysis, and astrophysics, with guiding notes on discovery, learning, and mathematical writing.
+
+## Planned themes
+
+- Elementary math for physics
+- Numerical analysis
+- Astrophysics
+- Proof & mathematical writing
+- Discovery heuristics
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-08

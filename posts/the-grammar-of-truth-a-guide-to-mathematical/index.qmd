@@ -1,0 +1,143 @@
+---
+title: "The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction"
+subtitle: "Casual explorations of mathematics"
+description: "Mathematical writing is an exercise in extreme clarity, where the goal is to lead a reader from a set of known truths to a new conclusion with such inevitability that no room remains for doubt."
+author: "Igor Kan"
+date: "2026-01-31"
+categories: ["proofs", "writing"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Originally published on Substack
+This is the Quarto edition of ["The Grammar of Truth: A Guide to Mathematical Writing and Proof Construction"](https://jvnu.substack.com/p/the-grammar-of-truth-a-guide-to-mathematical), first published 2026-01-31 on [Von Neumann Universe](https://jvnu.substack.com). It preserves the original essay and adds expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+
+Mathematical writing is an exercise in extreme clarity, where the goal is to lead a reader from a set of known truths to a new conclusion with such inevitability that no room remains for doubt. Unlike literary prose, which may value ambiguity or emotional resonance, mathematical prose values precision above all else. A proof is not merely a sequence of symbols; it is a specialized form of narrative. To write it well, one must treat the language of mathematics as a formal extension of natural language, adhering to rigorous standards of logic, notation, and structural organization.
+
+## The Architecture of a Proof
+
+A successful proof begins with a clear statement of the assumptions, often referred to as the hypotheses. It is essential to explicitly define the domain of all variables—for instance, specifying whether a number belongs to the set of integers or the set of complex numbers—before proceeding to the body of the argument. The internal logic of a proof must follow a linear, “if-then” progression. Every statement made must be a direct consequence of a previous statement, an established axiom, or a previously proven theorem. When the logic branches, as it does in a proof by cases, the writer must ensure that the cases are exhaustive, covering every possible scenario within the scope of the claim.
+
+Clarity in proof writing often comes from the effective use of connective tissue. A common error among beginners is the “wall of symbols,” where a proof consists entirely of equations with no accompanying text. Professional mathematical writing uses full sentences to provide context. Words such as “therefore,” “since,” “implies,” and “consequently” act as the logical glue that tells the reader *how* one line leads to the next. If an equation is the “what” of mathematics, the surrounding prose is the “why.” Furthermore, the proof should conclude with a definitive marker, such as a filled square (Halmos symbol) or the abbreviation Q.E.D., signaling that the logical journey is complete.
+
+## Notation and Terminology
+
+Precision in notation is the hallmark of a mature mathematician. Notation should be used to simplify, not to obfuscate. As a general rule, one should adhere to standard conventions—using \$i, j, k\$ for indices or \$\epsilon, \delta\$ for small quantities—unless there is a compelling reason to deviate. Over-notating a problem by introducing a new variable for every intermediate step can clutter the reader’s mental workspace; it is often better to reuse symbols if their scope is strictly limited or to describe a relationship in words if a formula would be unnecessarily complex.
+
+Terminology must be used with absolute consistency. In mathematics, words like “normal,” “regular,” and “complete” have highly specific, technical meanings that vary significantly depending on the field of study. A writer must never use a technical term colloquially within a proof, as this can lead to catastrophic misunderstandings of the underlying logic. When a new term is introduced, it should be formally defined immediately, often in a separate definition block, to ensure the reader and writer are operating under the same semantic constraints.
+
+## The Standards of Mathematical Articles
+
+In the context of a formal article, the presentation of mathematics requires a hierarchical structure. The core of the article is composed of definitions, lemmas, theorems, and corollaries. A lemma serves as a “stepping stone,” proving a smaller result that is necessary for the main argument. The theorem is the central result, the primary contribution of the paper. A corollary follows as a direct, often immediate consequence of the theorem. This hierarchy allows the reader to navigate the complexity of the argument, understanding which pieces of logic are foundational and which are the ultimate goals.
+
+References play a critical role in the ecosystem of mathematical literature. No result exists in a vacuum; every proof stands on the shoulders of centuries of prior work. Citations must be precise, pointing to specific theorem numbers or page numbers in the source text rather than just the book title. This allows the reader to verify the foundations of the current work without having to re-derive every known result in the field. Ultimately, the transition from a student who solves problems to a mathematician who writes them is marked by the realization that a proof is a social contract—a promise of truth made between a writer and a reader, bound by the universal laws of logic.
+
+## References
+
+Alcock, L. (2013). *How to Study for a Mathematics Degree*. Oxford University Press.
+
+Higham, N. J. (2020). *Handbook of Writing for the Mathematical Sciences* (3rd ed.). Society for Industrial and Applied Mathematics.
+
+Knuth, D. E., Larrabee, T., & Roberts, P. M. (1989). *Mathematical Writing*. Mathematical Association of America.
+
+Velleman, D. J. (2019). *How to Prove It: A Structured Approach* (3rd ed.). Cambridge University Press.
+
+::: {.callout-tip}
+## Expanded in this Quarto edition
+This companion adds a proof-anatomy table, a logical-connective glossary, a
+complete worked proof written in the recommended style, and a proof-writing
+checklist.
+:::
+
+## Anatomy of a mathematical argument
+
+| Component | Role | Example phrasing |
+|---|---|---|
+| Definitions | Fix the meaning of terms | "Call a number *prime* if..." |
+| Hypotheses | State what is assumed | "Let $n$ be an odd integer." |
+| Lemma | Small stepping-stone result | "First we show $p^2$ is even..." |
+| Theorem | Main claim | "Then $\sqrt{2}$ is irrational." |
+| Corollary | Immediate consequence | "No rational $r$ satisfies $r^2=2$." |
+
+## Connective glossary
+
+| Word | Logical reading |
+|---|---|
+| therefore / hence / so | $\Rightarrow$ (follows from preceding lines) |
+| since / because | $\Leftarrow$ (preceding line justifies this one) |
+| implies | $\Rightarrow$ |
+| if and only if / iff | $\Leftrightarrow$ |
+| suppose / assume | introduce a hypothesis for a sub-argument |
+| without loss of generality (WLOG) | justify a symmetric restriction |
+| Q.E.D. / □ | end of proof |
+
+## A worked proof in the recommended style
+
+**Theorem.** $\sqrt{2}$ is irrational.
+
+**Proof.** Suppose, for contradiction, that $\sqrt{2}$ is rational. Then we can
+write
+
+$$
+\sqrt{2} = \frac{p}{q}
+$$
+
+with $p,q \in \mathbb{Z}$, $q \neq 0$, and $\gcd(p,q)=1$. Squaring both sides
+gives
+
+$$
+p^2 = 2q^2,
+$$
+
+so $p^2$ is even. Since the square of an odd integer is odd, $p$ must be even;
+write $p = 2k$ for some $k \in \mathbb{Z}$. Substituting,
+
+$$
+(2k)^2 = 2q^2 \;\Longrightarrow\; 4k^2 = 2q^2 \;\Longrightarrow\; q^2 = 2k^2,
+$$
+
+so $q^2$ is even and therefore $q$ is even. Thus $2$ divides both $p$ and $q$,
+contradicting $\gcd(p,q)=1$. Hence $\sqrt{2}$ cannot be rational. □
+
+Notice the structure: definitions and hypotheses first, one consequence per
+sentence, connectives ("so", "hence", "contradicting") carrying the logic.
+
+## A reusable LaTeX skeleton
+
+```latex
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+
+\begin{theorem}
+For all $n \in \mathbb{N}$, $\sum_{k=1}^n (2k-1) = n^2$.
+\end{theorem}
+
+\begin{proof}
+By induction. For $n=1$ the claim is immediate. Assume it holds for $n$;
+then ...
+\end{proof}
+```
+
+## Proof-writing checklist
+
+- [ ] Every variable's domain is stated before use.
+- [ ] Every technical term is defined or previously defined.
+- [ ] Each sentence follows from earlier lines, a definition, or a cited theorem.
+- [ ] Connectives ("therefore", "since") make the direction of implication clear.
+- [ ] In a proof by cases, the cases are exhaustive.
+- [ ] Citations point to a specific theorem/page, not just a book title.
+- [ ] The proof ends with an explicit conclusion marker.
+
+## Revision history
+
+- v1.0.0 - 01/31/2026
+
+## Revision history
+
+- v1.0.0 - 01/31/2026
+- Quarto edition — expanded with code, equations, tables, and demos

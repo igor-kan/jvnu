@@ -1,0 +1,35 @@
+---
+title: "Von Neumann Universe"
+subtitle: "Casual explorations of mathematics"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Von Neumann Universe
+### Casual explorations of mathematics
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Von Neumann Universe](https://jvnu.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Casual recitations and explorations of mathematics: elementary mathematics for physics, numerical analysis, and astrophysics, with guiding notes on discovery, learning, and mathematical writing.
+
+## What you will find
+
+- Elementary math for physics
+- Numerical analysis
+- Astrophysics
+- Proof & mathematical writing
+- Discovery heuristics

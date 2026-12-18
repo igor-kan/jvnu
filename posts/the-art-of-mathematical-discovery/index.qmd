@@ -1,0 +1,139 @@
+---
+title: "The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention"
+subtitle: "Casual explorations of mathematics"
+description: "Mathematics is often presented in its final, polished form: a sequence of definitions followed by airtight theorems."
+author: "Igor Kan"
+date: "2026-01-31"
+categories: ["Von Neumann Universe"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Originally published on Substack
+This is the Quarto edition of ["The Art of Mathematical Discovery: A Guide to the Heuristic Process of Invention"](https://jvnu.substack.com/p/the-art-of-mathematical-discovery), first published 2026-01-31 on [Von Neumann Universe](https://jvnu.substack.com). It preserves the original essay and adds expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+
+Mathematics is often presented in its final, polished form: a sequence of definitions followed by airtight theorems. This “finished” view hides the chaotic and exhilarating process of discovery that precedes it. Discovering or inventing mathematics is not a linear march toward truth but an iterative cycle of experimentation, failure, and intuition. To discover math is to transition from being a consumer of known results to an architect of new structures, a journey that begins with the humble act of observation and ends with the formal proof.
+
+## Observation and the Generation of Examples
+
+The discovery process almost always starts with specific examples. When faced with a new concept or a difficult problem, the first step is to generate a large volume of data points. If one is studying prime numbers, one must list them; if one is studying a new geometric transformation, one must apply it to simple shapes like triangles and circles. These examples serve as the “laboratory” for the mathematician. By getting one’s hands dirty with concrete cases, the abstract structure begins to reveal its contours. It is often helpful to choose “extreme” or “minimal” examples—such as the number zero, the empty set, or a trivial graph—as these often highlight the boundary conditions of a potential rule.
+
+In the modern era, computers have become the ultimate engine for this exploratory phase. Programming languages like Python or Julia allow a researcher to generate thousands of examples in seconds, revealing patterns that would be invisible to a human with a pen and paper. This “experimental mathematics” allows for the visualization of complex functions or the testing of number-theoretic properties across billions of integers. However, a computer can only provide data; the human mind must perform the vital task of pattern recognition. This involves looking for invariants—properties that stay the same even when other variables change—and symmetries that suggest an underlying order.
+
+## The Heuristic Phase: Guessing and Conjecturing
+
+Once a pattern is observed, the process shifts to the formation of a hypothesis or a conjecture. This is the “educated guess” stage. Mathematicians use heuristics—mental shortcuts and strategies—to bridge the gap between observation and proof. One common heuristic is analogy: asking if the current problem looks like a problem solved in a different field. Another is the “specialization” strategy, where one solves a simpler version of the problem first to see if the logic scales upward. During this phase, estimation and “back-of-the-envelope” calculations are crucial. Before trying to prove that a sequence converges, a mathematician might check if the first hundred terms seem to be approaching a limit; if they do not, the effort of a formal proof can be spared.
+
+A conjecture is a statement that is suspected to be true but remains unproven. The history of mathematics is driven by such guesses, from Fermat’s Last Theorem to the Riemann Hypothesis. Formulating a good conjecture is an art in itself. It must be specific enough to be testable but general enough to be meaningful. The process of refinement often involves looking for counterexamples. A single counterexample can destroy a beautiful conjecture, forcing the researcher to go back to the data and revise the “rules” of their discovery. This cycle of “guess, test, and refine” is how mathematical intuition is sharpened.
+
+## From Discovery to Proof: The Methods of Resolution
+
+Solving a problem is only half of the journey; the other half is proving the solution to be universally true. The transition from an observation (e.g., “this seems to happen every time”) to a theorem (e.g., “this must happen every time”) requires a rigorous logical framework. Common approaches include direct proof, where one moves logically from axioms to the conclusion, and proof by induction, which is particularly effective for patterns involving natural numbers. If a direct approach fails, mathematicians often turn to proof by contradiction, assuming the opposite of their goal and showing it leads to a logical impossibility.
+
+The “why” and “how” of a result are just as important as the result itself. In academia, a proof is evaluated not just on its correctness, but on its “elegance”—the degree to which it reveals the fundamental reason for the result’s truth. In real-world applications, such as cryptography or engineering, the discovery process is often driven by necessity. The “when” of a discovery often coincides with a crisis in another field, such as the need for more secure data transmission leading to new discoveries in prime number theory. Regardless of the motivation, the final step is always the same: expressing the solution in a way that is clear, reproducible, and logically sound, ensuring that the new piece of mathematics can be used as a foundation for future discoveries.
+
+## References
+
+Hadamard, J. (1945). *The Psychology of Invention in the Mathematical Field*. Princeton University Press.
+
+Lakatos, I. (1976). *Proofs and Refutations: The Logic of Mathematical Discovery*. Cambridge University Press.
+
+Pólya, G. (1954). *Mathematics and Plausible Reasoning: Volume I: Induction and Analogy in Mathematics*. Princeton University Press.
+
+Pólya, G. (1945). *How to Solve It: A New Aspect of Mathematical Method*. Princeton University Press.
+
+::: {.callout-tip}
+## Expanded in this Quarto edition
+This companion adds a heuristic toolbox, a worked conjecture-and-proof example in
+LaTeX, a runnable exploration demo, and a discovery checklist.
+:::
+
+## The discovery loop
+
+| Stage | Activity | Output |
+|---|---|---|
+| Observe | Generate concrete examples, especially extreme/minimal ones | Data table |
+| Conjecture | Look for invariants and symmetries; state a testable guess | Candidate theorem |
+| Test | Search for counterexamples; vary parameters | Survives or fails |
+| Refine | Adjust the statement to dodge counterexamples | Sharper conjecture |
+| Prove | Direct proof, induction, or contradiction | Theorem |
+
+## Heuristic toolbox
+
+| Heuristic | Question to ask |
+|---|---|
+| Specialization | What happens in the simplest or smallest case? |
+| Generalization | Does the pattern persist when I add a parameter? |
+| Analogy | Have I seen the same structure in another field? |
+| Extreme cases | What happens at 0, 1, infinity, or the empty set? |
+| Working backwards | What would the goal imply, and can I reverse the steps? |
+| Counterexample hunt | Where does my conjecture break? |
+
+## Worked example: from observation to proof
+
+Compute the sum of the first $n$ odd numbers for small $n$:
+
+| $n$ | Sum of first $n$ odd numbers | $n^2$ |
+|---|---|---|
+| 1 | 1 | 1 |
+| 2 | 1 + 3 = 4 | 4 |
+| 3 | 1 + 3 + 5 = 9 | 9 |
+| 4 | 1 + 3 + 5 + 7 = 16 | 16 |
+
+The data suggests the conjecture
+
+$$
+\sum_{k=1}^{n} (2k-1) = n^2.
+$$
+
+**Base case.** For $n=1$, the left side is $1 = 1^2$.
+
+**Inductive step.** Assume $\sum_{k=1}^{n}(2k-1)=n^2$. Then
+
+$$
+\sum_{k=1}^{n+1}(2k-1)
+= \left(\sum_{k=1}^{n}(2k-1)\right) + (2n+1)
+= n^2 + 2n + 1
+= (n+1)^2.
+$$
+
+By induction the conjecture holds for all $n \ge 1$.
+
+## Runnable exploration demo
+
+`scripts/discovery_demo.py` tests small conjectures against data, including:
+
+```python
+def odd_sum(n: int) -> int:
+    return sum(2 * k - 1 for k in range(1, n + 1))
+
+def primes_beyond_three():
+    # Every prime greater than 3 is congruent to 1 or 5 mod 6.
+    return [p for p in range(4, 100) if (p % 6 in (1, 5)) and all(p % d for d in range(2, p))]
+```
+
+A computer gives you the data cheaply; the human job is to notice the invariant
+and then prove it.
+
+## Discovery checklist
+
+- [ ] I generated at least 10–20 concrete examples.
+- [ ] I included an extreme or minimal case.
+- [ ] I wrote the conjecture as a precise, testable statement.
+- [ ] I actively tried to break it with a counterexample.
+- [ ] I identified which heuristic the eventual proof uses.
+- [ ] I checked whether the result is interesting enough to be worth proving.
+
+## Revision history
+
+- v1.0.0 - 01/31/2026
+
+## Revision history
+
+- v1.0.0 - 01/31/2026
+- Quarto edition — expanded with code, equations, tables, and demos
